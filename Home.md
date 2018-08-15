@@ -1,81 +1,45 @@
 -------------------------------------------------------------------------------
-#      LTE Device to Device Communication Model for ns-3  V0.1 (06/13/2017)
+#      ns-3 Public Safety Communications  v1.0 (08/17/2018)
 -------------------------------------------------------------------------------
 
-This repository host the development of an LTE D2D model for ns-3. 
+This module provides extensions to the LTE including Device to Device (D2D) capabilities, as well as new propagation models and applications related to public safety communications.
 
-The implemented model is based on the LTE module available in ns-3.22, and it 
-supports the following additional features:
+The current model is based on ns-3.29 release and supports the following additional features:
 
-1. Out-of-coverage D2D synchronization
-2. D2D Discovery (in and out of coverage, UE_SELECTED mode only)
-3. D2D Communication (in coverage not fully tested)
-4. Static (configurable) resource scheduler 
-5. New physical layer error model (BLER curves)
-6. Various channel models
+Out of coverage synchronization
+In and out of coverage D2D Discovery
+In and out of coverage D2D Communication
+Various 3GPP based propagation models
+New application to simulate group-like communication
+Please refer to the following publication for further information about the LTE D2D capabilities, and the model implementation and validation details:
 
-
-Please refer to the following publication for further information about the
-LTE D2D functionalities background, and the model implementation and validation
-details:
-
-R. Rouil, F. Cintron, A. Ben Mosbah and S. Gamboa, "Implementation and 
-Validation of an LTE D2D Model for ns-3", Proceedings of the Workshop
-on ns-3 (WNS3 2017), June 2017, Porto, Portugal.
+R. Rouil, F. Cintron, A. Ben Mosbah and S. Gamboa, "Implementation and Validation of an LTE D2D Model for ns-3", Proceedings of the Workshop on ns-3 (WNS3 2017), June 2017, Porto, Portugal.
 
 Link: http://dl.acm.org/citation.cfm?id=3067668
 
-If you use our model in your research, please cite the above-mentioned paper.
+If you use our models in your research, please cite the above-mentioned paper.
 
-###### Future work:
+Future work:
 
-The following features are intended to be added to the project in the future: 
+The following features are intended to be added to the project in the future:
 
-1. In-coverage and partial coverage validation
-2. UE-to-Network relay
-3. Resource pool priority 
-4. Discovery SCHEDULED mode
-
+* UE-to-Network relay
+* Mission Critical Push-To-Talk (on and off network)
+* Enhanced EPC core
 
 ## Installation
 
 
-1. Clone or download the source code from this repository 
-2. Go into the LTE D2D ns-3 root directory (**~/d2d-ns-3.22/**) 
-3. Configure the project using the command 
-```
-  ./waf configure  
-```
-4. Build the project using the command
-```
-  ./waf build
-```
-
-To build the project in optimized mode for fast execution modify the command
-of step 3 as follows, and proceed afterwards with step 4. 
-```
-  ./waf configure -d optimized 
-```  
+The Public Safety Communications repository is a self-contained ns-3 repository and follows the same installation process as the main release of ns-3.
  
-## Usage
+## Maintenance
 
 
-The project includes several sets of simulation scripts created to validate
-the implemented functionalities, which can be found in the folder: 
-
-**~/d2d-ns-3.22/src/nist/examples/**
-
-Each set contains a README file with the description of the scripts, the
-instructions to follow to run them, and the expected output.  
-
-### Support
-
-
-**Installation support:**
+### Installation support
 
 Due to limited resources, we will provide assistance only for issues
 related to the installation of this code. 
-We strongly recommend to install the standard version of ns-3 prior to install
+We strongly recommend to install the standard version of ns-3 prior to installing
 our code. 
 
    Link: https://www.nsnam.org/docs/tutorial/html/getting-started.html
@@ -88,13 +52,16 @@ from the ns-3 community.
 Afterwards, the user can install our project and report to us only the issues
 related to our model installation.
 
-**Bugs:**
+### Bugs:
 
 If you find a bug when running the provided scenarios, please report it
 including detailed information about the scenario and error(s) observed.
 
-Please report issues to psc_ns3@nist.gov
+Please report issues to psc_ns3@list.nist.gov
 
+### Enhancements:
+
+We welcome contributions to this module. To do so, please make a pull request against the psc-dev branch on the github repository.
 
 ## License
 
@@ -123,3 +90,4 @@ For further information about the research conducted by the group, please refer
 to the following website: 
 https://www.nist.gov/programs-projects/public-safety-communications
 
+This release was ported from an earlier release, based on ns-3.22, to the ns-3.29 release, and was integrated with the LTE and buildings module, and extended to include additional example programs and tests, by CTTC and the University of Washington. This work was performed under the financial assistance award 70NANB17H170 from U.S. Department of Commerce, National Institute of Standards and Technology.
