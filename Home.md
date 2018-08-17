@@ -29,8 +29,13 @@ The following features are intended to be added to the project in the future:
 
 ## Installation
 
-
 The Public Safety Communications repository is a self-contained ns-3 repository and follows the same installation process as the main release of ns-3.
+
+## Documentation
+
+The model documentation and user manuals for this release is available.
+
+   Link: https://github.com/usnistgov/psc-ns3/blob/psc-1.0/ns3-psc-documentation.pdf
  
 ## Maintenance
 
@@ -52,14 +57,14 @@ from the ns-3 community.
 Afterwards, the user can install our project and report to us only the issues
 related to our model installation.
 
-### Bugs:
+### Bugs
 
 If you find a bug when running the provided scenarios, please report it
 including detailed information about the scenario and error(s) observed.
 
 Please report issues to psc_ns3@list.nist.gov
 
-### Enhancements:
+### Enhancements
 
 We welcome contributions to this module. To do so, please make a pull request against the psc-dev branch on the github repository.
 
