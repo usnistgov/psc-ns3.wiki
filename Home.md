@@ -1,4 +1,16 @@
 -------------------------------------------------------------------------------
+#      ns-3 Public Safety Communications psc-dev (11/16/2018)
+-------------------------------------------------------------------------------
+
+The development branch has been updated and include the following features:
+* A Mission Critical Push-to-talk (MCPTT) model supporting off network mode
+* An energy consumption model for flying a (single/multi)rotor unmanned aerial vehicle (UAV)
+* A UDP based application to generate many-to-many traffic models
+* Support for IPv6 in some D2D examples
+
+Use psc_ns3@list.nist.gov to report any issue.
+
+-------------------------------------------------------------------------------
 #      ns-3 Public Safety Communications  v1.0 (08/17/2018)
 -------------------------------------------------------------------------------
 
