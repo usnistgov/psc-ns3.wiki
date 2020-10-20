@@ -1,43 +1,42 @@
 -------------------------------------------------------------------------------
-#      ns-3 Public Safety Communications psc-dev (11/16/2018)
+#      ns-3 Public Safety Communications psc-dev (10/20/2020)
 -------------------------------------------------------------------------------
 
-The development branch has been updated and include the following features:
-* A Mission Critical Push-to-talk (MCPTT) model supporting off network mode
-* An energy consumption model for flying a (single/multi)rotor unmanned aerial vehicle (UAV)
-* A UDP based application to generate many-to-many traffic models
-* Support for IPv6 in some D2D examples
+The development branch is currently aligned with release v3.0.1 of the psc-ns3 repository.
 
 Use psc_ns3@list.nist.gov to report any issue.
 
 -------------------------------------------------------------------------------
-#      ns-3 Public Safety Communications  v1.0 (08/17/2018)
+#      ns-3 Public Safety Communications  v3.0.1 (10/20/2020)
 -------------------------------------------------------------------------------
 
 This module provides extensions to the LTE including Device to Device (D2D) capabilities, as well as new propagation models and applications related to public safety communications.
 
-The current model is based on ns-3.29 release and supports the following additional features:
+The current model is based on ns-3.31 release and supports the following features:
 
-Out of coverage synchronization
-In and out of coverage D2D Discovery
-In and out of coverage D2D Communication
-Various 3GPP based propagation models
-New application to simulate group-like communication
-Please refer to the following publication for further information about the LTE D2D capabilities, and the model implementation and validation details:
+* Extensive D2D model, supporting synchronization, discovery, and communication. 
+* Support for UE-to-Network model
+* Various 3GPP based propagation models
+* Off-network Mission Critical Push-to-Talk (MCPTT) protocol
+* UAV mobility energy model
+* HTTP application model
 
-R. Rouil, F. Cintron, A. Ben Mosbah and S. Gamboa, "Implementation and Validation of an LTE D2D Model for ns-3", Proceedings of the Workshop on ns-3 (WNS3 2017), June 2017, Porto, Portugal.
+Please refer to the following publications for further information about the LTE D2D capabilities, and the model implementation and validation details:
 
-Link: http://dl.acm.org/citation.cfm?id=3067668
+* R. Rouil, F. Cintron, A. Ben Mosbah and S. Gamboa, "Implementation and Validation of an LTE D2D Model for ns-3", Proceedings of the Workshop on ns-3 (WNS3 2017), June 2017, Porto, Portugal. (http://dl.acm.org/citation.cfm?id=3067668)
+* S. Gamboa, R. Thanigaivel and R. Rouil, "System Level Evaluation of UE-to-Network Relays in D2D-Enabled LTE Networks," 2019 IEEE 24th International Workshop on Computer Aided Modeling and Design of Communication Links and Networks (CAMAD), Limassol, Cyprus, 2019 (https://ieeexplore.ieee.org/document/8858441)
 
-If you use our models in your research, please cite the above-mentioned paper.
+
+If you use our models in your research, please cite the above-mentioned papers as applicable.
 
 Future work:
 
 The following features are intended to be added to the project in the future:
 
-* UE-to-Network relay
-* Mission Critical Push-To-Talk (on and off network)
-* Enhanced EPC core
+* On-network MCPTT
+* Incident scenarios
+* Video application model
+* New Radio (NR) ProSe
 
 ## Installation
 
@@ -47,7 +46,7 @@ The Public Safety Communications repository is a self-contained ns-3 repository 
 
 The model documentation and user manuals for this release is available.
 
-   Link: https://github.com/usnistgov/psc-ns3/blob/psc-1.0/ns3-psc-documentation.pdf
+   Link: https://github.com/usnistgov/psc-ns3/blob/psc-3.0/ns3-psc-documentation.pdf
  
 ## Maintenance
 
