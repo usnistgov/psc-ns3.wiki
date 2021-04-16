@@ -1,25 +1,26 @@
 -------------------------------------------------------------------------------
-#      ns-3 Public Safety Communications psc-dev (10/20/2020)
+#      ns-3 Public Safety Communications psc-dev (04/16/2021)
 -------------------------------------------------------------------------------
 
-The development branch is currently aligned with release v3.0.1 of the psc-ns3 repository.
+The development branch is currently aligned with release v4.0 of the psc-ns3 repository.
 
 Use psc_ns3@list.nist.gov to report any issue.
 
 -------------------------------------------------------------------------------
-#      ns-3 Public Safety Communications  v3.0.1 (10/20/2020)
+#      ns-3 Public Safety Communications  v4.0 (04/16/2021)
 -------------------------------------------------------------------------------
 
-This module provides extensions to the LTE including Device to Device (D2D) capabilities, as well as new propagation models and applications related to public safety communications.
+This module provides extensions to the LTE including Device to Device (D2D) capabilities and Mission Critical Push-to-Talk (MCPTT), as well as new propagation models and applications related to public safety communications.
 
-The current model is based on ns-3.31 release and supports the following features:
+The current model is based on ns-3.33 release and supports the following features:
 
 * Extensive D2D model, supporting synchronization, discovery, and communication. 
 * Support for UE-to-Network model
 * Various 3GPP based propagation models
-* Off-network Mission Critical Push-to-Talk (MCPTT) protocol
+* On-network and Off-network MCPTT protocol
 * UAV mobility energy model
 * HTTP application model
+* Video streaming model
 
 Please refer to the following publications for further information about the LTE D2D capabilities, and the model implementation and validation details:
 
@@ -33,9 +34,7 @@ Future work:
 
 The following features are intended to be added to the project in the future:
 
-* On-network MCPTT
 * Incident scenarios
-* Video application model
 * New Radio (NR) ProSe
 
 ## Installation
@@ -106,4 +105,4 @@ For further information about the research conducted by the group, please refer
 to the following website: 
 https://www.nist.gov/programs-projects/public-safety-communications
 
-This release was ported from an earlier release, based on ns-3.22, to the ns-3.29 release, and was integrated with the LTE and buildings module, and extended to include additional example programs and tests, by CTTC and the University of Washington. This work was performed under the financial assistance award 70NANB17H170 from U.S. Department of Commerce, National Institute of Standards and Technology.
+The integration of the initial ProSe module with the LTE and buildings module, as well as the creation of additional examples and tests, and contributions to on-network MCPTT support, was assisted by CTTC and the University of Washington. This work was performed under the financial assistance award 70NANB17H170 and 70NANB20H179 from U.S. Department of Commerce, National Institute of Standards and Technology.
