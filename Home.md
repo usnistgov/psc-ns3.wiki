@@ -22,10 +22,11 @@ The current model is based on ns-3.33 release and supports the following feature
 * HTTP application model
 * Video streaming model
 
-Please refer to the following publications for further information about the LTE D2D capabilities, and the model implementation and validation details:
+Please refer to the following publications for further information about the LTE D2D and MCPTT capabilities, including the implementation and validation details:
 
 * R. Rouil, F. Cintron, A. Ben Mosbah and S. Gamboa, "Implementation and Validation of an LTE D2D Model for ns-3", Proceedings of the Workshop on ns-3 (WNS3 2017), June 2017, Porto, Portugal. (http://dl.acm.org/citation.cfm?id=3067668)
 * S. Gamboa, R. Thanigaivel and R. Rouil, "System Level Evaluation of UE-to-Network Relays in D2D-Enabled LTE Networks," 2019 IEEE 24th International Workshop on Computer Aided Modeling and Design of Communication Links and Networks (CAMAD), Limassol, Cyprus, 2019 (https://ieeexplore.ieee.org/document/8858441)
+* W. Garey, T. Henderson, Y. Sun, R. Rouil, and S. Gamboa, “Modeling MCPTT and User Behavior in ns-3,” in Proceedings of the 11th International Conference on Simulation and Modeling Methodologies, Technologies and Applications, 2021, pp. 30–41, doi: 10.5220/0010513200300041
 
 
 If you use our models in your research, please cite the above-mentioned papers as applicable.
