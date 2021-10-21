@@ -1,13 +1,13 @@
 -------------------------------------------------------------------------------
-#      ns-3 Public Safety Communications psc-dev (04/16/2021)
+#      ns-3 Public Safety Communications psc-dev (10/20/2021)
 -------------------------------------------------------------------------------
 
-The development branch is currently aligned with release v4.0 of the psc-ns3 repository.
+The development branch is currently aligned with release v5.0 of the psc-ns3 repository.
 
 Use psc_ns3@list.nist.gov to report any issue.
 
 -------------------------------------------------------------------------------
-#      ns-3 Public Safety Communications  v4.0 (04/16/2021)
+#      ns-3 Public Safety Communications  v5.0 (10/20/2021)
 -------------------------------------------------------------------------------
 
 This module provides extensions to the LTE including Device to Device (D2D) capabilities and Mission Critical Push-to-Talk (MCPTT), as well as new propagation models and applications related to public safety communications.
@@ -21,6 +21,7 @@ The current model is based on ns-3.33 release and supports the following feature
 * UAV mobility energy model
 * HTTP application model
 * Video streaming model
+* Large scale incident scenarios
 
 Please refer to the following publications for further information about the LTE D2D and MCPTT capabilities, including the implementation and validation details:
 
@@ -35,7 +36,6 @@ Future work:
 
 The following features are intended to be added to the project in the future:
 
-* Incident scenarios
 * New Radio (NR) ProSe
 
 ## Installation
@@ -46,7 +46,7 @@ The Public Safety Communications repository is a self-contained ns-3 repository 
 
 The model documentation and user manuals for this release is available.
 
-   Link: https://github.com/usnistgov/psc-ns3/blob/psc-3.0/ns3-psc-documentation.pdf
+   Link: https://github.com/usnistgov/psc-ns3/blob/psc-5.0/ns3-psc-documentation.pdf
  
 ## Maintenance
 
